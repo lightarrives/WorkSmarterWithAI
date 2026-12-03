@@ -2,7 +2,7 @@
 
 新手跟着做就会，懂行的人也有干货。先按工作或生活场景找到任务，再选自己的 AI 工具跟着做。开源、持续更新。
 
-[搜索与全部内容](https://zbwork.github.io/WorkSmarterWithAI/search/) · [在线阅读](https://zbwork.github.io/WorkSmarterWithAI/) · [参与贡献](CONTRIBUTING.md) · [设计文档](design/设计文档.md)
+[搜索与全部内容](https://lightarrives.github.io/WorkSmarterWithAI/search/) · [在线阅读](https://lightarrives.github.io/WorkSmarterWithAI/) · [参与贡献](CONTRIBUTING.md) · [设计文档](design/设计文档.md)
 
 现有 6 篇迁移为 2 节新手课、4 篇任务，新增 8 个技能库条目。已发布任务覆盖职场通用、行政人事、新媒体运营、电商运营和 AI 应用开发。task-brief 技能包任务仍为草稿，等待至少一个工具实测通过。会议待办和第一条消息保留原有豆包真实截图；未新增实测结论。
 
@@ -42,7 +42,7 @@ VitePress 文档阅读、中文全文搜索、自动侧边栏、组合筛选与 
 
 ### GitHub Pages
 
-仓库的 Settings → Pages → Source 选择 **GitHub Actions**。`main` 推送后构建与部署到 `https://zbwork.github.io/WorkSmarterWithAI/`。工作流自动配置 `SITE_URL`、`SITE_BASE`。如果尚未开启 Pages，部署任务会提示配置。
+仓库的 Settings → Pages → Source 选择 **GitHub Actions**。`main` 推送后构建与部署到 `https://lightarrives.github.io/WorkSmarterWithAI/`。工作流自动配置 `SITE_URL`、`SITE_BASE`。如果尚未开启 Pages，部署任务会提示配置。
 
 ### Cloudflare Pages / Vercel
 
