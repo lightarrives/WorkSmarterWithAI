@@ -16,7 +16,7 @@ pnpm new task my-task-three-tools --scenario office --stage meeting --multi-tool
 pnpm new lesson my-first-lesson
 ```
 
-也可以直接复制模板文件。手动复制时，把 `{{DATE}}` 改为当天日期（例如 `2026-11-17`）、`{{AUTHOR}}` 改成 `zbwork`、`{{SCENARIO}}` 改为 `office`、`{{STAGE}}` 改为 `meeting`；新手课的 `{{LESSON}}` 填一个未使用的正整数。正文和文件顶部的 `title` 都改为你的标题。
+也可以直接复制模板文件。手动复制时，把 `{{DATE}}` 改为当天日期（例如 `2026-11-17`）、`{{AUTHOR}}` 改成 `lightarrives`、`{{SCENARIO}}` 改为 `office`、`{{STAGE}}` 改为 `meeting`；新手课的 `{{LESSON}}` 填一个未使用的正整数。正文和文件顶部的 `title` 都改为你的标题。
 
 ## 2. 文件放哪里
 

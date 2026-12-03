@@ -9,7 +9,7 @@ order: 23
 created: "2026-11-17"
 updated: "2026-11-17"
 sponsored: false
-authors: ["zbwork"]
+authors: ["lightarrives"]
 scenarios: [{"scenario": "commerce", "stage": "product"}]
 methods: [{"type": "app", "use": "doubao"}]
 featured: false

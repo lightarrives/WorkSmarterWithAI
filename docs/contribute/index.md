@@ -7,7 +7,7 @@ title: 参与贡献
 
 ## 提交问题
 
-[内容纠错、投稿推荐、求评测或工具失效](https://github.com/zbwork/WorkSmarterWithAI/issues/new/choose)。告诉我们是哪篇、卡在哪一步，最好附一张不含个人信息的截图。
+[内容纠错、投稿推荐、求评测或工具失效](https://github.com/lightarrives/WorkSmarterWithAI/issues/new/choose)。告诉我们是哪篇、卡在哪一步，最好附一张不含个人信息的截图。
 
 ## 新手检查
 
@@ -53,4 +53,4 @@ pnpm build
 
 ## 提交工具实测
 
-使用[工具实测投稿](https://github.com/zbwork/WorkSmarterWithAI/issues/new?template=tool-test.yml)，写清文章、工具、版本、日期和结果。技能包需要至少一个工具实测通过才进入默认列表。
+使用[工具实测投稿](https://github.com/lightarrives/WorkSmarterWithAI/issues/new?template=tool-test.yml)，写清文章、工具、版本、日期和结果。技能包需要至少一个工具实测通过才进入默认列表。

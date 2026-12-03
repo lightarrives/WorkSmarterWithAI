@@ -1,7 +1,7 @@
 export const contentConfig = {
   title: 'AI 提效指南',
-  author: 'zbwork',
-  repo: 'https://github.com/zbwork/WorkSmarterWithAI',
+  author: 'lightarrives',
+  repo: 'https://github.com/lightarrives/WorkSmarterWithAI',
   // 首页精选：职场、项目实战、生活各两篇，按此顺序展示。
   homeFeatured: ['meeting-actions','interview-to-post','app-requirements','shop-selection','dinner-plan','outing-schedule'],
   scenarioGroups: [
@@ -444,8 +444,8 @@ export const contentConfig = {
     "order": 3
   },
   {
-    "slug": "zhiban",
-    "name": "知办",
+    "slug": "readyagent",
+    "name": "ReadyAgent",
     "category": "待确认",
     "website": "",
     "docs": "",
@@ -486,7 +486,7 @@ export const contentConfig = {
   },
   formatLabels: {prompt:'提示词',skill:'技能包',mcp:'MCP 连接'},
   platformPreferenceKey: 'worksmarter-tool-v3',
-  platformIssue: 'https://github.com/zbwork/WorkSmarterWithAI/issues/new?template=tool-test.yml',
+  platformIssue: 'https://github.com/lightarrives/WorkSmarterWithAI/issues/new?template=tool-test.yml',
   costs: ['免费额度内', '免费', '低', '中', '高', '按所用工具计费'],
   statuses: ['unverified', 'active', 'outdated', 'deprecated'],
   formats: ['skill', 'mcp', 'prompt'],

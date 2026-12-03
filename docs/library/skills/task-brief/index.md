@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: 让 AI 先问清楚你要什么
 description: 先让 AI 问清楚，再动手，省得写完重来。
 libraryType: skill
@@ -21,7 +21,7 @@ platforms:
     verified: null
     version: null
     prerequisites: 会复制、粘贴和点击按钮
-  zhiban:
+  readyagent:
     level: 入门
     status: planned
     verified: null

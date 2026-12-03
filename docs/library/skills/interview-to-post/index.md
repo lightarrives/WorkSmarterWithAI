@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: 把访谈记录变成文章初稿
 description: 先列提纲，再写初稿，留下受访者真正说过的话。
 libraryType: skill

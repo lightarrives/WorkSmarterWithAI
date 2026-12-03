@@ -12,7 +12,7 @@ body:
     id: tool
     attributes:
       label: 工具 slug、客户端版本与模型
-      description: slug 使用 doubao、doubao-work、workbuddy、zhiban、codex 或 deepseek；普通聊天和技能导入分开记录。页面未显示的版本请写未显示，不猜测。
+      description: slug 使用 doubao、doubao-work、workbuddy、readyagent、codex 或 deepseek；普通聊天和技能导入分开记录。页面未显示的版本请写未显示，不猜测。
     validations:
       required: true
   - type: input

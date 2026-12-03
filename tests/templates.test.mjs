@@ -9,7 +9,7 @@ import {validateArticle,today} from '../scripts/content.mjs'
 for(const [name,type,count] of [['task','task',1],['task-multi-tool','task',3],['lesson','lesson',1]]){
  test(`${name} 模板填入基本信息后通过内容校验，工具记录与正文对应`,()=>{
   let source=fs.readFileSync(new URL(`../templates/${name}.md`,import.meta.url),'utf8')
-  for(const [key,value] of Object.entries({DATE:today(),AUTHOR:'zbwork',SCENARIO:'office',STAGE:'meeting',LESSON:'99'}))source=source.replaceAll('{{'+key+'}}',value)
+  for(const [key,value] of Object.entries({DATE:today(),AUTHOR:'lightarrives',SCENARIO:'office',STAGE:'meeting',LESSON:'99'}))source=source.replaceAll('{{'+key+'}}',value)
   const {data,content}=matter(source),article=deriveArticle({...data,contentType:type,body:content})
   assert.deepEqual(validateArticle(article),[])
   const blocks=platformBlocks(content)

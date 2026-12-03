@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: 把商品评论分成喜欢和不满意
 description: 把零散评论分成“喜欢什么”和“哪里不满意”。
 libraryType: skill

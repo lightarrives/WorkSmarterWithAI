@@ -14,7 +14,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 platforms:
   workbuddy:
     level: 入门
@@ -22,7 +22,7 @@ platforms:
     verified: null
     version: null
     prerequisites: 会复制、粘贴和点击按钮
-  zhiban:
+  readyagent:
     level: 入门
     status: planned
     verified: null
@@ -110,7 +110,7 @@ featured: false
 
 :::
 
-::: platform zhiban
+::: platform readyagent
 :::
 
 ::: platform codex

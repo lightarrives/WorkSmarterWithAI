@@ -9,7 +9,7 @@ order: 25
 created: "2026-11-17"
 updated: "2026-11-17"
 sponsored: false
-authors: ["zbwork"]
+authors: ["lightarrives"]
 scenarios: [{"scenario": "teacher", "stage": "exercises"}]
 methods: [{"type": "app", "use": "doubao"}]
 featured: false

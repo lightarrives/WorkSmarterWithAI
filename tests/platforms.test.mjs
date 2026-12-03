@@ -35,8 +35,8 @@ test('缺平台、日期、版本、截图的技能不能通过校验',()=>{
  bad.platforms.codex={...p(),verified:'2099-01-01'};assert.ok(validateArticle(bad).some(e=>e.includes('日期不合法')))
 })
 test('planned/unsupported 不允许步骤，unsupported 必须有原因',()=>{
- const a=structuredClone(skill);a.body=a.body.replace('::: platform zhiban\n:::','::: platform zhiban\n点安装\n:::');assert.ok(validateArticle(a).some(e=>e.includes('不允许写操作步骤')))
- a.platforms.zhiban.status='unsupported';assert.ok(validateArticle(a).some(e=>e.includes('必须写原因')))
+ const a=structuredClone(skill);a.body=a.body.replace('::: platform readyagent\n:::','::: platform readyagent\n点安装\n:::');assert.ok(validateArticle(a).some(e=>e.includes('不允许写操作步骤')))
+ a.platforms.readyagent.status='unsupported';assert.ok(validateArticle(a).some(e=>e.includes('必须写原因')))
 })
 test('新手平台拒绝命令行，Codex 标签可以记录命令',()=>{
  const body='\n```bash\npnpm install\n```\n'

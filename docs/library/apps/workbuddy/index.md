@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: WorkBuddy
 description: 办公智能体：安装、登录与使用说明。
 libraryType: app

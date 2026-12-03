@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: 豆包
 description: 对话助手（App / 网页）：安装、登录与使用说明。
 libraryType: app

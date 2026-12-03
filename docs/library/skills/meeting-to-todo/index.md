@@ -5,7 +5,7 @@ created: '2026-11-16'
 updated: '2026-11-16'
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 name: 把会议记录变成待办表
 description: 复制几句会议记录，得到一张“谁做什么、什么时候做”的表。
 libraryType: skill

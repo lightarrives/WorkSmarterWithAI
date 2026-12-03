@@ -7,7 +7,7 @@ title: 关于这本手册
 
 ## 谁在维护？
 
-由 [zbwork](https://github.com/zbwork) 维护，所有正文和网站代码都公开在 [GitHub](https://github.com/zbwork/WorkSmarterWithAI)。
+由 [lightarrives](https://github.com/lightarrives) 维护，所有正文和网站代码都公开在 [GitHub](https://github.com/lightarrives/WorkSmarterWithAI)。
 
 ## 我们怎样写？
 

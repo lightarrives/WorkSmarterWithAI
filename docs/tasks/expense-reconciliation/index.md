@@ -9,7 +9,7 @@ order: 24
 created: "2026-11-17"
 updated: "2026-11-17"
 sponsored: false
-authors: ["zbwork"]
+authors: ["lightarrives"]
 scenarios: [{"scenario": "finance", "stage": "expenses"}]
 methods: [{"type": "app", "use": "doubao"}]
 featured: false

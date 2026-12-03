@@ -25,7 +25,7 @@
 
 - 工具唯一来源为 apps。doubao 表示普通聊天，doubao-work 表示豆包工作。普通聊天实测不能证明技能导入成功。
 - 推荐做法为技能包的任务，必须包含所有 skills: true 工具的记录和标签；至少 1 个 active 才公开列出，否则保留为草稿，可通过 /search/?draft=1 查看。
-- 知办能力待确认：skills: null，skillCandidate: true，仅保留 planned 标签，不建立应用条目，不宣称支持导入。确认能力后再调整配置。
+- ReadyAgent能力待确认：skills: null，skillCandidate: true，仅保留 planned 标签，不建立应用条目，不宣称支持导入。确认能力后再调整配置。
 - frontmatter 保留 platforms；正文连续使用 ::: platform slug。读者界面统一叫“工具”。URL ?platform= 优先于跨文章偏好，再按配置顺序选择。
 - active 必须有真实 verified、version 和该工具的真实截图；unverified 不填实测日期；planned/unsupported 不写步骤，unsupported 必须说明原因。每个工具超过 90 天独立提醒复测。
 - 文章难度、状态、最近实测日期由工具记录派生。推荐做法的最低工具级别用于列表；筛选工具与级别时必须匹配同一个工具。

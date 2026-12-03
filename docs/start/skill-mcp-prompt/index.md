@@ -18,7 +18,7 @@ verified: null
 status: unverified
 sponsored: false
 authors:
-  - zbwork
+  - lightarrives
 platforms: {}
 lesson: 2
 ---
